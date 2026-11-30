@@ -8,4 +8,5 @@ public class GestionRiegoApplication {
     public static void main(String[] a) {
         SpringApplication.run(GestionRiegoApplication.class, a);
     }
+
 }
