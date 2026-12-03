@@ -39,16 +39,13 @@ public class FirebaseConfig {
 
             credentials =
                     GoogleCredentials.fromStream(
-                            new ByteArrayInputStream(
-                                    decoded
-                            )
+                            new ByteArrayInputStream(decoded)
                     );
 
         } else {
 
             credentials =
-                    GoogleCredentials
-                            .getApplicationDefault();
+                    GoogleCredentials.getApplicationDefault();
         }
 
         FirebaseOptions options =
